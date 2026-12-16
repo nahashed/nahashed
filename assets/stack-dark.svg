@@ -6,30 +6,30 @@
 <g font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" fill="#f0f3f6">
 <text x="44" y="47" font-size="22" font-weight="600">Languages &amp; technologies</text>
 <text x="28" y="75" font-size="13" fill="#9da7b3">CODE VOLUME / OWNED PROJECTS</text>
-<rect x="28.000" y="96" width="346.230" height="8" fill="#ed2207"/>
+<rect x="28.000" y="96" width="338.407" height="8" fill="#ed2207"/>
 <circle cx="33" cy="128" r="4" fill="#ed2207"/>
 <text x="48" y="133" font-size="15">TypeScript</text>
-<text x="732" y="133" text-anchor="end" font-size="15" fill="#9da7b3">49.2%</text>
-<rect x="374.230" y="96" width="252.204" height="8" fill="#db775d"/>
+<text x="732" y="133" text-anchor="end" font-size="15" fill="#9da7b3">48.1%</text>
+<rect x="366.407" y="96" width="262.407" height="8" fill="#db775d"/>
 <circle cx="33" cy="158" r="4" fill="#db775d"/>
 <text x="48" y="163" font-size="15">Rust</text>
-<text x="732" y="163" text-anchor="end" font-size="15" fill="#9da7b3">35.8%</text>
-<rect x="626.434" y="96" width="51.608" height="8" fill="#bb958b"/>
+<text x="732" y="163" text-anchor="end" font-size="15" fill="#9da7b3">37.3%</text>
+<rect x="628.814" y="96" width="50.442" height="8" fill="#bb958b"/>
 <circle cx="33" cy="188" r="4" fill="#bb958b"/>
 <text x="48" y="193" font-size="15">JavaScript</text>
-<text x="732" y="193" text-anchor="end" font-size="15" fill="#9da7b3">7.3%</text>
-<rect x="678.042" y="96" width="24.444" height="8" fill="#989fa9"/>
+<text x="732" y="193" text-anchor="end" font-size="15" fill="#9da7b3">7.2%</text>
+<rect x="679.256" y="96" width="23.891" height="8" fill="#989fa9"/>
 <circle cx="33" cy="218" r="4" fill="#989fa9"/>
 <text x="48" y="223" font-size="15">HTML</text>
-<text x="732" y="223" text-anchor="end" font-size="15" fill="#9da7b3">3.5%</text>
-<rect x="702.486" y="96" width="19.113" height="8" fill="#69798b"/>
+<text x="732" y="223" text-anchor="end" font-size="15" fill="#9da7b3">3.4%</text>
+<rect x="703.148" y="96" width="18.681" height="8" fill="#69798b"/>
 <circle cx="33" cy="248" r="4" fill="#69798b"/>
 <text x="48" y="253" font-size="15">Shell</text>
 <text x="732" y="253" text-anchor="end" font-size="15" fill="#9da7b3">2.7%</text>
-<rect x="721.598" y="96" width="10.402" height="8" fill="#44556d"/>
+<rect x="721.829" y="96" width="10.171" height="8" fill="#44556d"/>
 <circle cx="33" cy="278" r="4" fill="#44556d"/>
 <text x="48" y="283" font-size="15">Other</text>
-<text x="732" y="283" text-anchor="end" font-size="15" fill="#9da7b3">1.5%</text>
+<text x="732" y="283" text-anchor="end" font-size="15" fill="#9da7b3">1.4%</text>
 <path d="M28 296H732" stroke="#30363d"/>
 <text x="28" y="322" font-size="12" fill="#9da7b3">DETECTED TECHNOLOGIES</text>
 <text x="28" y="348" font-size="16" font-weight="500">Deno / grammY / SQLite / PostgreSQL</text>
